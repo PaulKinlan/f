@@ -4,9 +4,14 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "for f in lib/*.js vite.config.js tests/*.test.mjs; do node --check \"$f\" || exit 1; done",
+    "test": "node --test tests/*.test.mjs"
   },
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "files": [
     "dist/*"
   ],
