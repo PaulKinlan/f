@@ -28,9 +28,9 @@
   },
   "devDependencies": {
     "@paulkinlan/reactive-prompt": "^0.6.17",
-    "@preact/signals": "^2.0.1",
-    "vite": "^7.3.7",
-    "vitest": "^4.1.12"
+    "@preact/signals": "^2.11.4",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "author": "Paul Kinlan <paul.kinlan@gmail.com>",
   "license": "Apache-2.0",
