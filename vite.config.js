@@ -37,4 +37,9 @@ export default defineConfig({
     },
     sourcemap: true,
   },
+  test: {
+    include: ["tests/**/*.test.mjs"],
+    environment: "node",
+    testTimeout: 30000,
+  },
 });

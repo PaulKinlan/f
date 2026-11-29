@@ -1,12 +1,13 @@
 {
   "name": "@paulkinlan/f",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
     "check": "for f in lib/*.js vite.config.js tests/*.test.mjs; do node --check \"$f\" || exit 1; done",
-    "test": "node --test tests/*.test.mjs"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "type": "module",
   "engines": {
@@ -22,10 +23,14 @@
       "import": "./dist/index.js"
     }
   },
+  "dependencies": {
+    "@preact/signals-core": "^1.14.5"
+  },
   "devDependencies": {
     "@paulkinlan/reactive-prompt": "^0.6.17",
     "@preact/signals": "^2.0.1",
-    "vite": "^7.3.7"
+    "vite": "^7.3.7",
+    "vitest": "^4.1.12"
   },
   "author": "Paul Kinlan <paul.kinlan@gmail.com>",
   "license": "Apache-2.0",
